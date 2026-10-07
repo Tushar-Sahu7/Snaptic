@@ -8,3 +8,5 @@ skills-lock.json
 .agent/
 docs/*
 .gemini/
+*.pdf
+*.txt
